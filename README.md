@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 768px)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-phone-dark.png">
-  <source media="(max-width: 768px)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-phone-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-dark.png">
+  <source media="(max-width: 768px)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-phone-light.png">
+  <source media="(prefers-color-scheme: dark) and (max-width: 768px)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-phone-dark.png">
   <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-light.png" alt="Filip Fylyp. Intelligent Systems student in Košice, Slovakia." width="100%">
 </picture>
 
