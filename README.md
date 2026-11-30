@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 768px)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/banner-phone-dark.png">
-  <source media="(max-width: 768px)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/banner-phone-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/banner-dark.png">
-  <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/banner-light.png" alt="Filip Fylyp. Intelligent Systems student in Košice, Slovakia." width="100%">
+  <source media="(prefers-color-scheme: dark) and (max-width: 768px)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-phone-dark.png">
+  <source media="(max-width: 768px)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-phone-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-dark.png">
+  <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-light.png" alt="Filip Fylyp. Intelligent Systems student in Košice, Slovakia." width="100%">
 </picture>
 
 I study Intelligent Systems at the Technical University of Košice. This autumn I'm on Erasmus+ at the University of Eastern Finland in Joensuu, and next year I'm looking for a master's in AI. Outside of classes I go to hackathons, volunteer and travel when I can.
@@ -15,8 +15,8 @@ I'm currently learning how to learn. I'm a bit shy, but I enjoy a friendly chat.
 
 <a href="https://github.com/kassxxv/speech-emotion-recognition-using-cnn">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-ser-dark.png">
-    <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-ser-light.png" alt="Speech emotion recognition" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-ser-dark.png">
+    <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-ser-light.png" alt="Speech emotion recognition" width="100%">
   </picture>
 </a>
 
@@ -24,8 +24,8 @@ I'm currently learning how to learn. I'm a bit shy, but I enjoy a friendly chat.
 
 <a href="https://github.com/kassxxv/junction-2026-lafa">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-junction-dark.png">
-    <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-junction-light.png" alt="Junction 2026: LAFA" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-junction-dark.png">
+    <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-junction-light.png" alt="Junction 2026: LAFA" width="100%">
   </picture>
 </a>
 
@@ -34,7 +34,7 @@ I'm currently learning how to learn. I'm a bit shy, but I enjoy a friendly chat.
 <a href="https://github.com/kassxxv/id3-gen-of-decision-trees">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-id3-dark.png">
-    <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-id3-light.png" alt="ID3 decision trees" width="100%">
+    <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-id3-light.png" alt="ID3 decision trees" width="100%">
   </picture>
 </a>
 
@@ -43,7 +43,7 @@ I'm currently learning how to learn. I'm a bit shy, but I enjoy a friendly chat.
 <a href="https://github.com/kassxxv/aqa-course-hillel">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-tests-dark.png">
-    <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-tests-light.png" alt="Test automation course" width="100%">
+    <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-tests-light.png" alt="Test automation course" width="100%">
   </picture>
 </a>
 
