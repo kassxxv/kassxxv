@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/banner-light.png" alt="Filip Fylyp. Intelligent Systems student in Košice, Slovakia." width="100%">
 </picture>
 
-I study Intelligent Systems at the Technical University of Košice. This autumn I'm on Erasmus+ at the University of Eastern Finland in Joensuu, and next year I'm looking for a master's in AI. Outside of classes I go to hackathons, volunteer and travel when I can.
+I study Intelligent Systems at the Technical University of Košice. This autumn I'm on Erasmus+ at the University of Eastern Finland in Joensuu, and next year I'm looking for a master's. Outside of classes I go to hackathons, volunteer and travel when I can.
 
 I'm currently learning how to learn. I'm a bit shy, but I enjoy a friendly chat. If you're building something, need a teammate for a hackathon, or want to compare notes, write to me.
 
