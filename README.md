@@ -33,7 +33,7 @@ I'm currently learning how to learn. I'm a bit shy, but I enjoy a friendly chat.
 
 <a href="https://github.com/kassxxv/id3-gen-of-decision-trees">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-id3-dark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-id3-dark.png">
     <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-id3-light.png" alt="ID3 decision trees" width="100%">
   </picture>
 </a>
@@ -42,7 +42,7 @@ I'm currently learning how to learn. I'm a bit shy, but I enjoy a friendly chat.
 
 <a href="https://github.com/kassxxv/aqa-course-hillel">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/assets/project-tests-dark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-tests-dark.png">
     <img src="https://raw.githubusercontent.com/kassxxv/kassxxv/main/project-tests-light.png" alt="Test automation course" width="100%">
   </picture>
 </a>
